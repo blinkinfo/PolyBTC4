@@ -1,0 +1,16 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "outputDirectory": ".next",
+  "installCommand": "npm install --legacy-peer-deps",
+  "regions": ["bom1"],
+  "env": {
+    "NEXT_PUBLIC_CLOB_REST_BASE": "https://clob.polymarket.com",
+    "NEXT_PUBLIC_GAMMA_API": "https://gamma-api.polymarket.com",
+    "NEXT_PUBLIC_CLOB_WS_MARKET": "wss://ws-subscriptions-clob.polymarket.com/ws/market",
+    "NEXT_PUBLIC_CLOB_WS_USER": "wss://ws-subscriptions-clob.polymarket.com/ws/user",
+    "NEXT_PUBLIC_RTDS_WS": "wss://ws-live-data.polymarket.com",
+    "NEXT_PUBLIC_BINANCE_WS": "wss://stream.binance.com:9443/ws/btcusdt@ticker",
+    "NEXT_PUBLIC_COINBASE_WS": "wss://advanced-trade-ws.coinbase.com"
+  }
+}
